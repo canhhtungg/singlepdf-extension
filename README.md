@@ -61,8 +61,9 @@ Vậy là cài xong! 🎉
 ### Cách 2: Lưu nhanh 1 chạm (không cần mở khung)
 - **Chuột phải** vào bất kỳ đâu trên trang web → chọn **Lưu trang này thành PDF (SinglePDF)**.
 - Hoặc bấm phím tắt:
-  - **Windows:** `Alt` + `Shift` + `P`
-  - **macOS:** `Option (⌥)` + `Shift` + `P`
+  - **Windows:** `Ctrl` + `Shift` + `P`
+  - **macOS:** `Command (⌘)` + `Shift` + `P`
+  - *(Lưu ý: Trên một số máy, `Ctrl+Shift+P` / `⌘+Shift+P` bị trùng với lệnh in mặc định của Chrome nên trình duyệt không tự gán sẵn. Nếu bấm mà hiện hộp thoại In thay vì tải PDF, bạn chỉ cần vào `chrome://extensions/shortcuts`, tìm **SinglePDF** rồi gán lại phím tắt bạn thích.)*
 
 ---
 

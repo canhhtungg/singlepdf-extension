@@ -19,6 +19,7 @@ const elements = {
   loadLazyImagesToggle: document.getElementById("loadLazyImagesToggle"),
   unlockCopyToggle: document.getElementById("unlockCopyToggle"),
   avoidPageBreakSplitToggle: document.getElementById("avoidPageBreakSplitToggle"),
+  modKeyLabel: document.getElementById("modKeyLabel"),
   segButtons: Array.from(document.querySelectorAll(".seg-btn")),
 };
 
@@ -86,6 +87,10 @@ function applyProgressPayload(payload) {
 }
 
 async function init() {
+  if (elements.modKeyLabel && /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent)) {
+    elements.modKeyLabel.textContent = "⌘";
+  }
+
   const stored = await chrome.storage.sync.get(DEFAULT_SETTINGS);
   currentSettings = normalizeSettings(stored);
   renderSettings();
