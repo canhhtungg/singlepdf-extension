@@ -35,8 +35,8 @@
   "commands": {
     "save-pdf": {
       "suggested_key": {
-        "default": "Ctrl+Shift+P",
-        "mac": "Command+Shift+P"
+        "default": "Alt+Shift+P",
+        "mac": "Alt+Shift+P"
       },
       "description": "Lưu nhanh trang hiện tại thành file PDF"
     }
